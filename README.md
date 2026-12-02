@@ -7,3 +7,5 @@ Create a new repository named dzoft-automate, with a README (initializes main). 
 
 ## Next technical milestone
 Register a Microsoft identity application supporting personal and work/school accounts. Test delegated OAuth using an appropriate library (authorization code with PKCE); then test narrow Graph scopes and a real read-only action. A server-side scheduler and secure token storage would be required for unattended automation. Native Power Automate deployment remains a separate unproven Dataverse/licensing spike. Do not claim production readiness, compliance or live integrations.
+
+GitHub Pages deployment enabled.
